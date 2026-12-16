@@ -1,0 +1,6 @@
+﻿message_id,customer_id,channel,received_at,answered_at,subject,body,order_ref,severity_hint
+MSG-1001,CUST-01,app,2026-12-14T07:15:00Z,,بسته هنوز نرسیده,سفارش من هنوز به دستم نرسیده و رهگیری هم تغییری نکرده.,BZ-10001,high
+MSG-1002,CUST-02,email,2026-12-14T08:10:00Z,2026-12-14T08:35:00Z,Payment issue,I was charged twice for the same order.,BZ-10002,high
+MSG-1003,CUST-03,web_form,2026-12-14T09:00:00Z,,ورود به حساب,کد تأیید ورود برای من ارسال نمی‌شود.,,medium
+MSG-1004,CUST-04,telegram,2026-12-14T09:20:00Z,,Damaged item,The device arrived damaged and will not turn on.,BZ-10004,high
+MSG-1005,CUST-01,app,2026-12-14T07:15:00Z,,بسته هنوز نرسیده,سفارش من هنوز به دستم نرسیده و رهگیری هم تغییری نکرده.,BZ-10001,high
