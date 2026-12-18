@@ -146,4 +146,4 @@ npm run build
 
 ## License
 
-No license has been added yet. Unless a license is explicitly added, standard copyright restrictions apply to reuse.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
